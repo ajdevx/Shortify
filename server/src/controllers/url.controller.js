@@ -11,7 +11,7 @@ const urlShotnerController = async (req,res)=>{
         shortUrl: shortURL
     })
     res.status(201).json({
-   shortUrl: `http://localhost:4000/sh/new/${shortURL}`
+   shortUrl: `https://shortify-5uwf.onrender.com/sh/new/${shortURL}`
 });
     
 }
