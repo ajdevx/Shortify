@@ -1,7 +1,7 @@
-# 🚀 Shortify – Full Stack URL Shortener                                                                           
+# 🚀 Shortify – URL Shortener                                                                           
 
-A simple and efficient **URL Shortener** built with a modern full-stack setup.  
-Shortify allows users to generate short links and manage them through a clean interface.
+A simple and efficient **URL Shortener** build with Express.js
+Shortify allows users to generate short links and store them into database.
 
 🌐 **Live Frontend:** https://ajdevx.github.io/Shortify/  
 📦 **Repository:** https://github.com/ajdevx/Shortify  
